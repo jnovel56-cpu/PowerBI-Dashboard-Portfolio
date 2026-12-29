@@ -17,6 +17,14 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3C5D,50:1B9AAA,100:17BEBB&height=120&section=header&text=Prepare%20→%20Visualise%20→%20Analyse&fontSize=28&fontColor=ffffff" alt="banner"/>
 
+<div align="center">
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=1B9AAA&center=true&vCenter=true&width=720&lines=Data+Analyst+%7C+Finance+MIS+%7C+8%2B+Years;Power+BI+%C2%B7+Tableau+%C2%B7+SQL+%C2%B7+Python+%C2%B7+R;Turning+finance+data+into+decisions)](https://git.io/typing-svg)
+
+[![Skill Icons](https://skillicons.dev/icons?i=python,r,postgres,mysql,excel,git,github,vscode&theme=light)](https://skillicons.dev)
+
+</div>
+
 </div>
 
 ---
@@ -175,6 +183,146 @@ VAR PriorYear = CALCULATE ( [Revenue], SAMEPERIODLASTYEAR ( 'Date'[Date] ) )
 RETURN DIVIDE ( [Revenue] - PriorYear, PriorYear )
 ```
 Full library: **[DAX/measures.md](DAX/measures.md)** · [SQL](SQL/finance-mis-queries.sql) · [Python](Python/sales-analysis.py) · [Architecture](Documentation/architecture.md)
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=jnovel56-cpu&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B3C5D&title_color=17BEBB&icon_color=F2C811&text_color=ffffff)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jnovel56-cpu&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B3C5D&title_color=17BEBB&text_color=ffffff)
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=jnovel56-cpu&theme=tokyonight&hide_border=true&background=0B3C5D&ring=17BEBB&fire=F2C811&currStreakLabel=17BEBB)
+
+![Trophies](https://github-profile-trophy.vercel.app/?username=jnovel56-cpu&theme=tokyonight&no-frame=true&no-bg=true&column=6&margin-w=8)
+
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=jnovel56-cpu&bg_color=0B3C5D&color=17BEBB&line=F2C811&point=ffffff&area=true&hide_border=true)
+
+![Profile Views](https://komarev.com/ghpvc/?username=jnovel56-cpu&color=1B9AAA&style=for-the-badge&label=PROFILE+VIEWS)
+
+</div>
+
+---
+
+## 🧠 Analytics Toolkit Map
+
+```mermaid
+mindmap
+  root((Novel J<br/>Data Analyst))
+    Prepare
+      Tableau Prep
+      Power Query
+      SQL
+      Excel
+    Visualise
+      Power BI
+      Tableau
+      DAX
+      LOD Expressions
+    Analyse
+      Python pandas
+      R tidyverse
+      Statistics
+      Forecasting
+    Finance MIS
+      Month-End Reporting
+      Variance Analysis
+      KPI Frameworks
+      Order-to-Cash
+```
+
+## 🎯 Skills Quadrant
+
+```mermaid
+quadrantChart
+    title Skills: Depth vs Business Impact
+    x-axis "Growing" --> "Expert"
+    y-axis "Supporting" --> "High Impact"
+    quadrant-1 "Lead with these"
+    quadrant-2 "High impact, keep growing"
+    quadrant-3 "Foundation"
+    quadrant-4 "Expert support skills"
+    "Power BI / DAX": [0.95, 0.95]
+    "Finance MIS": [0.93, 0.92]
+    "Advanced Excel": [0.92, 0.85]
+    "SQL": [0.80, 0.88]
+    "Power Query": [0.80, 0.82]
+    "Tableau": [0.60, 0.80]
+    "Tableau Prep": [0.60, 0.75]
+    "Python": [0.60, 0.78]
+    "R / RStudio": [0.58, 0.72]
+```
+
+## 🛤️ Career Timeline
+
+```mermaid
+timeline
+    title Career Journey
+    Finance MIS : Reporting & month-end close
+                : Excel automation & KPI packs
+    Business Intelligence : Power BI dashboards
+                          : DAX, modelling & executive reporting
+    Advanced Analytics : SQL · Python · R
+                       : Tableau & Tableau Prep
+    Next : Senior Data Analyst
+         : Top-company BI / analytics role
+```
+
+## 🗓️ Portfolio Roadmap (Gantt)
+
+```mermaid
+gantt
+    title Portfolio Build Roadmap
+    dateFormat  YYYY-MM-DD
+    axisFormat  %b %Y
+    section Completed
+    CFO Analytics Dashboard     :done,    a1, 2026-12-14, 2026-12-29
+    Visual Portfolio README     :done,    a2, 2026-12-29, 2026-12-30
+    section In Progress
+    Tableau Dashboards          :active,  b1, 2027-01-01, 45d
+    Tableau Prep Flows          :active,  b2, 2027-01-15, 45d
+    RStudio Analysis Report     :         b3, 2027-02-01, 40d
+    section Planned
+    Sales Analytics Dashboard   :         c1, 2027-03-01, 40d
+    Order-to-Cash Dashboard     :         c2, 2027-04-01, 40d
+    HR Analytics Dashboard      :         c3, 2027-05-01, 40d
+```
+
+## 📉 KPI Sparklines (sample data)
+
+**Revenue trend**
+```mermaid
+xychart-beta
+    title "Revenue by Month (K, sample)"
+    x-axis [Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec]
+    y-axis "Revenue (K)" 0 --> 30
+    line [8, 9, 18, 11, 12, 13, 10, 19, 14, 15, 17, 22]
+```
+
+**Gross Profit % trend**
+```mermaid
+xychart-beta
+    title "Gross Profit % by Month (sample)"
+    x-axis [Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec]
+    y-axis "Gross Profit %" 75 --> 100
+    line [85.6, 83.2, 84.8, 84.4, 85.2, 84.2, 83.5, 85.0, 84.2, 84.6, 85.1, 86.1]
+```
+
+**Segment mix flow**
+```mermaid
+sankey-beta
+    Revenue,Consumer,116
+    Revenue,Corporate,71
+    Revenue,Home Office,43
+    Consumer,Gross Profit,102
+    Corporate,Gross Profit,63
+    Home Office,Gross Profit,38
+    Gross Profit,Net Profit,196
+    Gross Profit,Expenses,7
+```
+
 
 ---
 
