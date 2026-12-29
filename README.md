@@ -9,8 +9,11 @@
 ![Excel](https://img.shields.io/badge/Excel-Advanced-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-Data_Analysis-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![DAX](https://img.shields.io/badge/DAX-Measures_%26_KPIs-ED8B00?style=for-the-badge)
+![Tableau](https://img.shields.io/badge/Tableau-Dashboards-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+![Tableau Prep](https://img.shields.io/badge/Tableau_Prep-Data_Prep-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+![RStudio](https://img.shields.io/badge/RStudio-tidyverse_%7C_ggplot2-75AADB?style=for-the-badge&logo=rstudio&logoColor=white)
 
-**[LinkedIn](https://www.linkedin.com/in/novel-j-a63072a0/)** · **[GitHub](https://github.com/jnovel56-cpu)** · **[CFO Dashboard](Finance-Dashboard/)** · **[SQL Samples](SQL/)** · **[Python Samples](Python/)**
+**[LinkedIn](https://www.linkedin.com/in/novel-j-a63072a0/)** · **[GitHub](https://github.com/jnovel56-cpu)** · **[CFO Dashboard](Finance-Dashboard/)** · **[Tableau](Tableau/)** · **[Tableau Prep](Tableau-Prep/)** · **[RStudio](RStudio/)** · **[SQL Samples](SQL/)** · **[Python Samples](Python/)**
 
 </div>
 
@@ -18,8 +21,8 @@
 
 ## 🧭 Navigation
 
-| [👤 About](#-about) | [🛠️ Skills](#️-skills-matrix) | [📊 Projects](#-projects) | [💡 Insights](#-key-insights) | [🧮 DAX](#-dax-measures) | [🗺️ Roadmap](#️-roadmap) | [📬 Contact](#-contact) |
-|---|---|---|---|---|---|---|
+| [👤 About](#-about) | [🛠️ Skills](#️-skills-matrix) | [📊 Projects](#-projects) | [💡 Insights](#-key-insights) | [🧮 DAX](#-dax-measures) | [📈 Tableau & R](#-tableau-tableau-prep--rstudio) | [🗺️ Roadmap](#️-roadmap) | [📬 Contact](#-contact) |
+|---|---|---|---|---|---|---|---|
 
 > **Note:** Dashboards in this portfolio use sample/simulated business data. Projects marked *Planned* are in progress; *Completed* projects include screenshots/documentation.
 
@@ -56,6 +59,9 @@ Finance MIS professional with 8+ years turning operational and financial data in
 | Advanced Excel | ⭐⭐⭐⭐⭐ Expert | Pivot models, automation, MIS packs |
 | Python (pandas) | ⭐⭐⭐ Intermediate | Data cleaning, exploratory analysis |
 | Finance MIS | ⭐⭐⭐⭐⭐ Expert | Month-end, budgeting, variance analysis |
+| Tableau Desktop | ⭐⭐⭐ Intermediate | Interactive dashboards, LOD, parameters, actions |
+| Tableau Prep Builder | ⭐⭐⭐ Intermediate | Data cleaning flows, joins, unions, pivots |
+| R / RStudio (tidyverse) | ⭐⭐⭐ Intermediate | dplyr wrangling, ggplot2 visualisation, reporting |
 
 ---
 
@@ -104,6 +110,15 @@ Receivables ageing (0–30/31–60/61–90/90+), collections efficiency, DSO and
 ### 6. 👥 HR Analytics Dashboard — 🔄 Planned
 Headcount, attrition, hiring funnel and cost-per-hire.
 
+### 7. 📈 Tableau Sales & Finance Dashboards — 🔄 In Progress
+**[View →](Tableau/)** Interactive Tableau dashboards with LOD expressions, parameters, dashboard actions and drill-downs. Screenshots/workbooks to be added as projects complete.
+
+### 8. 🧹 Tableau Prep Data Flows — 🔄 In Progress
+**[View →](Tableau-Prep/)** Reusable Prep flows for cleaning, joining and pivoting finance/sales data, outputting clean extracts for Tableau and Power BI.
+
+### 9. 📐 RStudio Statistical Analysis — 🔄 In Progress
+**[View →](RStudio/)** tidyverse (dplyr/ggplot2) analysis scripts for sales/finance data — wrangling, summary statistics and publication-quality charts.
+
 ---
 
 ## 💡 Key Insights
@@ -115,6 +130,8 @@ What these dashboards are designed to reveal:
 3. **Mix effects** — segment/category split explains *why* totals move.
 4. **Cost concentration** — Pareto view focuses cost action where it matters.
 5. **Working capital risk** — ageing buckets flag cash stuck in receivables.
+6. **Data quality first** — Tableau Prep flows catch duplicates, nulls and mismatched keys before dashboards are built.
+7. **Statistical depth** — RStudio adds distribution, correlation and trend analysis beyond dashboard KPIs.
 
 ---
 
@@ -147,6 +164,18 @@ RETURN
 
 ---
 
+## 📈 Tableau, Tableau Prep & RStudio
+
+| Tool | Folder | Focus |
+|---|---|---|
+| Tableau Desktop | [Tableau/](Tableau/) | Dashboards, LOD expressions, parameters, actions, storytelling |
+| Tableau Prep Builder | [Tableau-Prep/](Tableau-Prep/) | Cleaning flows, joins/unions/pivots, scheduled extracts |
+| RStudio | [RStudio/](RStudio/) | tidyverse wrangling, ggplot2 charts, statistical analysis |
+
+**Why three tools?** Tableau Prep prepares trusted data → Tableau/Power BI present it → RStudio analyses it statistically. Together they cover the full analytics pipeline: **prepare → visualise → analyse**.
+
+---
+
 ## 🗺️ Roadmap
 
 - [x] CFO Analytics dashboard + insights
@@ -155,6 +184,9 @@ RETURN
 - [ ] Order-to-Cash ageing dashboard
 - [ ] Executive one-page dashboard
 - [ ] Publish dashboard screenshots for every project
+- [ ] Tableau dashboard workbook + screenshots
+- [ ] Tableau Prep flow examples with before/after data
+- [ ] RStudio analysis report (R Markdown)
 
 ---
 
