@@ -12,8 +12,11 @@
 ![Python](https://img.shields.io/badge/Python-pandas-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![RStudio](https://img.shields.io/badge/RStudio-tidyverse-75AADB?style=for-the-badge&logo=rstudio&logoColor=white)
 ![DAX](https://img.shields.io/badge/DAX-KPIs-ED8B00?style=for-the-badge)
+![AI](https://img.shields.io/badge/AI-Fundamentals-7C3AED?style=for-the-badge)
+![Claude](https://img.shields.io/badge/Claude-Advanced-D97706?style=for-the-badge)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-Advanced-10A37F?style=for-the-badge)
 
-**[💼 LinkedIn](https://www.linkedin.com/in/novel-j-a63072a0/)** · **[🐙 GitHub](https://github.com/jnovel56-cpu)** · **[🏦 CFO Dashboard](Finance-Dashboard/)** · **[📈 Tableau](Tableau/)** · **[🧹 Tableau Prep](Tableau-Prep/)** · **[📐 RStudio](RStudio/)**
+**[💼 LinkedIn](https://www.linkedin.com/in/novel-j-a63072a0/)** · **[🐙 GitHub](https://github.com/jnovel56-cpu)** · **[🏦 CFO Dashboard](Finance-Dashboard/)** · **[📈 Tableau](Tableau/)** · **[🧹 Tableau Prep](Tableau-Prep/)** · **[📐 RStudio](RStudio/)** · **[🤖 AI](AI/)**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3C5D,50:1B9AAA,100:17BEBB&height=120&section=header&text=Prepare%20→%20Visualise%20→%20Analyse&fontSize=28&fontColor=ffffff" alt="banner"/>
 
@@ -31,8 +34,8 @@
 
 ## 🧭 Navigation
 
-| [👤 About](#-about) | [🛠️ Skills](#️-skills) | [📊 Projects](#-projects) | [📈 Trends](#-trends--visual-insights) | [🎨 Colours](#-colour-palette) | [💡 Insights](#-key-insights) | [🗺️ Roadmap](#️-roadmap) | [📬 Contact](#-contact) |
-|---|---|---|---|---|---|---|---|
+| [👤 About](#-about) | [🛠️ Skills](#️-skills) | [📊 Projects](#-projects) | [📈 Trends](#-trends--visual-insights) | [🎨 Colours](#-colour-palette) | [💡 Insights](#-key-insights) | [🗺️ Roadmap](#️-roadmap) | [🤖 AI](#-ai-expertise--claude--chatgpt) | [📬 Contact](#-contact) |
+|---|---|---|---|---|---|---|---|---|
 
 > **Note:** Dashboards use sample/simulated business data. *Completed* projects include documentation/insights; *Planned / In Progress* are labelled honestly.
 
@@ -61,6 +64,10 @@ Finance MIS professional with **8+ years** turning operational and financial dat
 | Tableau Prep | Intermediate | ██████░░░░ 60% |
 | Python (pandas) | Intermediate | ██████░░░░ 60% |
 | R / RStudio | Intermediate | ██████░░░░ 60% |
+| AI Fundamentals | Advanced | ████████░░ 80% |
+| Claude | Advanced | █████████░ 90% |
+| ChatGPT | Advanced | █████████░ 90% |
+| Prompt Engineering | Advanced | █████████░ 90% |
 
 ---
 
@@ -108,6 +115,7 @@ flowchart LR
 | 7 | 📊 Tableau Dashboards | [Tableau/](Tableau/) | 🔄 In Progress |
 | 8 | 🧹 Tableau Prep Flows | [Tableau-Prep/](Tableau-Prep/) | 🔄 In Progress |
 | 9 | 📐 RStudio Analysis | [RStudio/](RStudio/) | 🔄 In Progress |
+| 10 | 🤖 AI-Assisted Analytics | [AI/](AI/) | ✅ Active |
 
 ---
 
@@ -326,6 +334,23 @@ sankey-beta
 
 ---
 
+---
+
+## 🤖 AI Expertise — Claude & ChatGPT
+
+Advanced, daily professional use of **Claude** and **ChatGPT** for Finance MIS and Data Analytics — with human verification of every number.
+
+| Area | How I use it |
+|---|---|
+| 🧠 AI Fundamentals | LLMs, prompt engineering, embeddings, RAG, agents — [AI/README.md](AI/README.md) |
+| 🟠 Claude | Long-document analysis, variance commentary, DAX/SQL generation, dashboard design, code review — [workflows](AI/claude-workflows.md) |
+| 🟢 ChatGPT | Data analysis, Excel formulas, Python automation, reporting templates — [workflows](AI/chatgpt-workflows.md) |
+| 📚 Prompt Library | Ready prompts for MIS/Data Analyst tasks — [prompt-library.md](AI/prompt-library.md) |
+| 🐍 AI + Python | Anonymised KPI summary → AI commentary pattern — [ai-assisted-analysis.py](Python/ai-assisted-analysis.py) |
+
+**Principles:** no confidential data shared · specify output format · verify totals against source · document reusable prompts.
+
+
 ## 🗺️ Roadmap
 
 - [x] CFO Analytics dashboard + insights
@@ -335,6 +360,7 @@ sankey-beta
 - [ ] Order-to-Cash ageing dashboard
 - [ ] Tableau workbook + Prep flow examples
 - [ ] R Markdown analysis report
+- [x] AI fundamentals, Claude & ChatGPT workflows + prompt library
 
 ## 📬 Contact
 
@@ -366,5 +392,6 @@ sankey-beta
 | Insights | [Business insights](Documentation/business-insights.md) · [CFO dashboard case study](Documentation/case-study-cfo-dashboard.md) |
 | Data | [Datasets & data dictionary](Datasets/README.md) |
 | Projects | [Sales dashboard plan](Projects/sales-dashboard-plan.md) · [Order-to-Cash plan](Projects/o2c-dashboard-plan.md) |
+| AI | [Fundamentals](AI/README.md) · [Claude](AI/claude-workflows.md) · [ChatGPT](AI/chatgpt-workflows.md) · [Prompt library](AI/prompt-library.md) |
 
 > All working files use sample/simulated data and show real analysis patterns: window functions, cohorts, Pareto/ABC, forecasting with MAPE, DSO/ageing, and margin/segment/seasonality insights.
