@@ -22,6 +22,24 @@
 
 <div align="center">
 
+[![Running text](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2200&pause=600&color=F2C811&background=0B3C5D&center=true&vCenter=true&width=820&height=46&lines=%F0%9F%94%8C+API+Integrations+%E2%80%94+REST+%C2%B7+Power+BI+%C2%B7+Tableau+%C2%B7+Google+Sheets;%F0%9F%A4%96+Claude+%26+ChatGPT+APIs+%E2%80%94+AI+commentary+on+KPIs;%F0%9F%93%8A+Live+data+%E2%86%92+Python+%E2%86%92+Dashboard+%E2%86%92+Decisions)](https://github.com/jnovel56-cpu/PowerBI-Dashboard-Portfolio/tree/main/API)
+
+<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:7C3AED,50:1B9AAA,100:F2C811&height=70&section=header&text=Colour-Filled%20Visual%20Analytics&fontSize=24&fontColor=ffffff" alt="colour banner"/>
+
+![REST API](https://img.shields.io/badge/REST_API-Integrations-0B3C5D?style=for-the-badge)
+![Python requests](https://img.shields.io/badge/Python-requests-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Power BI API](https://img.shields.io/badge/Power_BI-API-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Tableau API](https://img.shields.io/badge/Tableau-API-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+![Google Sheets](https://img.shields.io/badge/Google_Sheets-API-34A853?style=for-the-badge&logo=googlesheets&logoColor=white)
+![GitHub API](https://img.shields.io/badge/GitHub-API-181717?style=for-the-badge&logo=github&logoColor=white)
+![Claude API](https://img.shields.io/badge/Claude-API-D97706?style=for-the-badge)
+![ChatGPT API](https://img.shields.io/badge/ChatGPT-API-10A37F?style=for-the-badge)
+
+</div>
+
+
+<div align="center">
+
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=1B9AAA&center=true&vCenter=true&width=720&lines=Data+Analyst+%7C+Finance+MIS+%7C+8%2B+Years;Power+BI+%C2%B7+Tableau+%C2%B7+SQL+%C2%B7+Python+%C2%B7+R;Turning+finance+data+into+decisions)](https://git.io/typing-svg)
 
 [![Skill Icons](https://skillicons.dev/icons?i=python,r,postgres,mysql,excel,git,github,vscode&theme=light)](https://skillicons.dev)
@@ -351,6 +369,59 @@ Advanced, daily professional use of **Claude** and **ChatGPT** for Finance MIS a
 **Principles:** no confidential data shared · specify output format · verify totals against source · document reusable prompts.
 
 
+
+## 🔌 API Integrations — Hands-on Projection
+
+Live data into dashboards: **REST APIs → Python → data model → Power BI / Tableau → AI commentary → decisions.**
+Full details: **[API/README.md](API/README.md)** · Working code: **[Python/api-integration.py](Python/api-integration.py)**
+
+| Integration | Hands-on use |
+|---|---|
+| 🌐 REST APIs | Paginated JSON pulls with Python `requests`, auth headers, retries |
+| 🟡 Power BI API | Dataset refresh automation, workspace management |
+| 🟠 Tableau API | Publish workbooks, refresh extracts |
+| 🟢 Google Sheets API | MIS inputs, shared trackers |
+| ⚫ GitHub API | Portfolio & repo analytics automation |
+| 🤖 Claude / ChatGPT APIs | KPI variance commentary from anonymised summaries |
+
+```mermaid
+sequenceDiagram
+    participant API as 🌐 REST API
+    participant Py as 🐍 Python
+    participant BI as 📊 Power BI / Tableau
+    participant AI as 🤖 Claude / ChatGPT
+    participant U as 👔 Leadership
+    Py->>API: GET data (auth header, paginated)
+    API-->>Py: JSON pages
+    Py->>Py: Clean · validate · deduplicate
+    Py->>BI: Refresh dataset / extract
+    BI-->>U: Live KPI dashboard
+    Py->>AI: Anonymised KPI summary
+    AI-->>U: Commentary draft (human-verified)
+```
+
+```mermaid
+flowchart LR
+    A[🌐 Source APIs]:::navy --> B[🐍 Python requests]:::teal
+    B --> C[🗄️ Clean Data Model]:::purple
+    C --> D[📊 Power BI]:::gold
+    C --> E[📈 Tableau]:::orange
+    C --> F[📗 Google Sheets]:::green
+    D --> G[🎯 Decisions]:::red
+    E --> G
+    F --> G
+    classDef navy fill:#0B3C5D,color:#fff,stroke:#F2C811,stroke-width:2px
+    classDef teal fill:#1B9AAA,color:#fff,stroke:#0B3C5D,stroke-width:2px
+    classDef purple fill:#7C3AED,color:#fff,stroke:#F2C811,stroke-width:2px
+    classDef gold fill:#F2C811,color:#000,stroke:#0B3C5D,stroke-width:2px
+    classDef orange fill:#E97627,color:#fff,stroke:#0B3C5D,stroke-width:2px
+    classDef green fill:#34A853,color:#fff,stroke:#0B3C5D,stroke-width:2px
+    classDef red fill:#D64545,color:#fff,stroke:#F2C811,stroke-width:2px
+```
+
+> 🔐 Secrets in environment variables · handle pagination & 429 rate limits · validate totals after every load · no confidential data to AI APIs.
+
+
 ## 🗺️ Roadmap
 
 - [x] CFO Analytics dashboard + insights
@@ -392,6 +463,7 @@ Advanced, daily professional use of **Claude** and **ChatGPT** for Finance MIS a
 | Insights | [Business insights](Documentation/business-insights.md) · [CFO dashboard case study](Documentation/case-study-cfo-dashboard.md) |
 | Data | [Datasets & data dictionary](Datasets/README.md) |
 | Projects | [Sales dashboard plan](Projects/sales-dashboard-plan.md) · [Order-to-Cash plan](Projects/o2c-dashboard-plan.md) |
+| API | [API integrations](API/README.md) · [Python API client](Python/api-integration.py) |
 | AI | [Fundamentals](AI/README.md) · [Claude](AI/claude-workflows.md) · [ChatGPT](AI/chatgpt-workflows.md) · [Prompt library](AI/prompt-library.md) |
 
 > All working files use sample/simulated data and show real analysis patterns: window functions, cohorts, Pareto/ABC, forecasting with MAPE, DSO/ageing, and margin/segment/seasonality insights.
