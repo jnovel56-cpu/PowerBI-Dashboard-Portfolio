@@ -350,3 +350,21 @@ sankey-beta
 <i>Turning finance data into decisions — one dashboard at a time.</i>
 
 </div>
+
+---
+
+## 📂 Working Files & Deep Insights
+
+| Area | Files |
+|---|---|
+| SQL | [Advanced queries](SQL/advanced-queries.sql) · [Data cleaning](SQL/data-cleaning.sql) |
+| Python | [Finance analysis](Python/finance-analysis.py) · [Forecasting](Python/forecasting.py) |
+| Excel | [Advanced Excel & Power Query](Excel/README.md) |
+| Power BI | [Advanced DAX](PowerBI/dax-advanced.md) |
+| Tableau | [Calculated fields & LOD](Tableau/calculated-fields.md) |
+| RStudio | [Statistical analysis](RStudio/statistical-analysis.R) |
+| Insights | [Business insights](Documentation/business-insights.md) · [CFO dashboard case study](Documentation/case-study-cfo-dashboard.md) |
+| Data | [Datasets & data dictionary](Datasets/README.md) |
+| Projects | [Sales dashboard plan](Projects/sales-dashboard-plan.md) · [Order-to-Cash plan](Projects/o2c-dashboard-plan.md) |
+
+> All working files use sample/simulated data and show real analysis patterns: window functions, cohorts, Pareto/ABC, forecasting with MAPE, DSO/ageing, and margin/segment/seasonality insights.
