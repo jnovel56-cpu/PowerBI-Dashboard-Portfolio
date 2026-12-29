@@ -2,7 +2,7 @@
 
 # 📊 Novel J — Data Analyst Portfolio
 
-### Assistant Manager – MIS (Finance) · 8+ Years · Bengaluru, India
+### Assistant Manager – MIS (Finance) · 16+ Years · Bengaluru, India
 
 ![Power BI](https://img.shields.io/badge/Power_BI-Expert-0B3C5D?style=for-the-badge&logo=powerbi&logoColor=F2C811)
 ![Tableau](https://img.shields.io/badge/Tableau-Dashboards-E97627?style=for-the-badge&logo=tableau&logoColor=white)
